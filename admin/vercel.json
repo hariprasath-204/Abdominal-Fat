@@ -1,7 +1,8 @@
 {
   "rewrites": [
-    { "source": "/privacy.html", "destination": "/privacy.html" },
-    { "source": "/delete-account.html", "destination": "/delete-account.html" },
-    { "source": "/(.*)", "destination": "/index.html" }
+    {
+      "source": "/((?!.*\\.).*)",
+      "destination": "/index.html"
+    }
   ]
 }
